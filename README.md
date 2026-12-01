@@ -1,4 +1,4 @@
-# ASCII Video Player — плагин для VS Code
+# ASCII Video Player - плагин для VS Code
 
 **Автор:** Крестовников Марк Алексеевич, группа M3103  
 **IDE:** Visual Studio Code  
